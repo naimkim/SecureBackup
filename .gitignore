@@ -1,0 +1,21 @@
+# Backup files
+*.sql
+*.sql.gz
+*.gpg
+
+# Logs
+*.log
+
+# GPG keys
+*.asc
+secring.gpg
+pubring.gpg
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+*.swp
+*.swo
+*~
